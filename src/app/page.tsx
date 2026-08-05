@@ -14,7 +14,7 @@ import ServicesSection from "@/components/ServicesSection";
 import HeroSection2 from "@/components/HeroSection2";
 import AboutSection2 from "@/components/AboutSection2";
 import Headersection from "@/components/Headersection";
-
+import Contactsection from "@/components/Contactsection";
 
 export default function page() {
   return (
@@ -35,6 +35,7 @@ export default function page() {
       <HeroSection2/>
       <AboutSection2/> */}
       <Headersection/>
+      <Contactsection/>
     </>
   );
 }
