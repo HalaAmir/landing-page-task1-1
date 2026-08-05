@@ -15,6 +15,8 @@ import HeroSection2 from "@/components/HeroSection2";
 import AboutSection2 from "@/components/AboutSection2";
 import Headersection from "@/components/Headersection";
 import Contactsection from "@/components/Contactsection";
+import Servicesection from "@/components/Servicesection";
+
 
 export default function page() {
   return (
@@ -36,6 +38,7 @@ export default function page() {
       <AboutSection2/> */}
       <Headersection/>
       <Contactsection/>
+      <Servicesection/>
     </>
   );
 }
