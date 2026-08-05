@@ -13,12 +13,13 @@ import CallToActionSection from "@/components/CallToActionSection";
 import ServicesSection from "@/components/ServicesSection";
 import HeroSection2 from "@/components/HeroSection2";
 import AboutSection2 from "@/components/AboutSection2";
+import Headersection from "@/components/Headersection";
 
 
 export default function page() {
   return (
     <>
-      <Navbar />
+      {/* <Navbar />
       <Herosection />
       <Aboutsection />
       <Testimonial/>
@@ -32,7 +33,8 @@ export default function page() {
       <StatisticsSection/>
       <ServicesSection/>
       <HeroSection2/>
-      <AboutSection2/>
+      <AboutSection2/> */}
+      <Headersection/>
     </>
   );
 }
